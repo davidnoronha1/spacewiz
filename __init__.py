@@ -1,6 +1,6 @@
 import mobase
 
-from .main import MyPlugin
+from .main import spacewiz
 
 def createPlugin() -> mobase.IPlugin:
-    return MyPlugin()
+    return spacewiz()
