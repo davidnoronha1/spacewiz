@@ -1,0 +1,3 @@
+[submodule "native/unarr"]
+	path = native/unarr
+	url = git@github.com:selmf/unarr.git
