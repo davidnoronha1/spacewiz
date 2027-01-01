@@ -83,7 +83,7 @@ class spacewiz(mobase.IPluginTool):
             modInstallation = Path(mod_.installationFile())
             if not modInstallation.is_absolute():
                 modInstallation = modDownloadDir / modInstallation 
-            modSize = getSizeOfDirectory(modDir) + getSizeOfFile(modInstallation))
+            modSize = getSizeOfDirectory(modDir) + getSizeOfFile(modInstallation)
             mods.append((mod_.installationFile(), modSize, modCat))
         
         mods.sort(key = lambda a : a[1], reverse=True)
@@ -176,7 +176,7 @@ class spacewiz(mobase.IPluginTool):
         return "spacewiz"
     
     def description(self) -> str:
-        return "a plugin description"
+        return "Shows how much disk space each mod uses, grouped by separator or category"
     
     def version(self) -> mobase.VersionInfo:
         return mobase.VersionInfo(1, 0, 0, mobase.ReleaseType.FINAL)
